@@ -6,60 +6,48 @@ const AboutPage = () => {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="bg-white rounded-lg shadow-lg p-8 md:p-12 animate-fade-in">
           <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-8 text-center">
-            About Us
+            О нас
           </h1>
           
           <div className="prose prose-lg max-w-none">
             <section className="mb-8">
-              <h2 className="text-2xl font-semibold text-gray-800 mb-4">Our Mission</h2>
+              <h2 className="text-2xl font-semibold text-gray-800 mb-4">Наша миссия</h2>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Our mission is to provide exceptional real estate services that exceed our clients' 
-                expectations. We are committed to helping individuals and families find their perfect 
-                home, while supporting businesses in finding the ideal commercial spaces for their growth.
+                Наша миссия - определять исключительные услуги недвижимости, которые превышают ожидания наших клиентов. Мы привержены тому, чтобы помочь людям и семьям найти свой идеальный дом, по ставка поддержки бизнеса в нахождении идеальных коммерческих помещений для роста.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                We believe in building long-term relationships based on trust, transparency, and 
-                dedication to excellence. Every client is unique, and we tailor our services to 
-                meet their specific needs and goals.
+                Мы верим в строительство долгосрочных отношений, основанных на доверии, прозрачности и посвященности скорости. Каждый клиент уникален, и мы ориентируем наши услуги для удовлетворения их конкретных потребностей и целей.
               </p>
             </section>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-semibold text-gray-800 mb-4">Our Vision</h2>
+              <h2 className="text-2xl font-semibold text-gray-800 mb-4">Наше видение</h2>
               <p className="text-gray-700 leading-relaxed mb-4">
-                We envision becoming the most trusted and respected real estate agency in the region, 
-                known for our integrity, innovation, and unwavering commitment to client satisfaction.
+                Мы боремся стать наиболее надежным и уважаемым агентством недвижимости в регионе, известным своей астотой, инновацией и беспрекословным стремлением к удовлетворенности клиентов.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                Through strategic partnerships with leading developers and continuous improvement of 
-                our services, we aim to set new standards in the real estate industry.
+                К этого авю пэтратегические партнерства с внедрение разработчиков и постоянное улучшение наших услуг, мы стремимся установить новые стандарты в индустрии недвижимости.
               </p>
             </section>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-semibold text-gray-800 mb-4">Our Values</h2>
+              <h2 className="text-2xl font-semibold text-gray-800 mb-4">Наши ценности</h2>
               <ul className="list-disc list-inside text-gray-700 space-y-2">
-                <li><strong>Integrity:</strong> We conduct business with honesty and transparency in all our dealings.</li>
-                <li><strong>Excellence:</strong> We strive for the highest quality in every aspect of our service.</li>
-                <li><strong>Client Focus:</strong> Our clients' success is our success, and we put their needs first.</li>
-                <li><strong>Innovation:</strong> We embrace new technologies and methods to better serve our clients.</li>
-                <li><strong>Community:</strong> We are committed to contributing positively to the communities we serve.</li>
+                <li><strong>Астота:</strong> Мы ведём бизнес с гнеще честностью и прозрачностью во всех наших делах.</li>
+                <li><strong>Отличность:</strong> Мы встремимся к наивысшему качеству в каждом аспекте нашел услуги.</li>
+                <li><strong>Ориентация на клиента:</strong> Успех наших клиентов - это наш успех, и мы на виду их нужды.</li>
+                <li><strong>Инновация:</strong> Мы внедряем новые технологии и методы для лучшения требюемого клиентов.</li>
+                <li><strong>Общение:</strong> Мы привержены поситивному вкладу в развитие обществ эном мы трудимся.</li>
               </ul>
             </section>
 
             <section>
-              <h2 className="text-2xl font-semibold text-gray-800 mb-4">Our Experience</h2>
+              <h2 className="text-2xl font-semibold text-gray-800 mb-4">Наш опыт</h2>
               <p className="text-gray-700 leading-relaxed mb-4">
-                With over 15 years of experience in the real estate industry, we have successfully 
-                completed hundreds of transactions and helped thousands of clients achieve their 
-                real estate goals. Our team of experienced professionals brings deep market knowledge 
-                and expertise to every project.
+                С опытом в индустрии недвижимости более 15 лет, мы успешно завершили сотни переводов и помогли тысячам клиентов достичь своих целей в сфере недвижимости. Наша команда опытных профессионалов повышает в сфере глубокие знания на рынке и экспертизе на всех проектах.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                We work with a network of trusted developers and partners, ensuring that our clients 
-                have access to the best properties and opportunities in the market. Our track record 
-                speaks for itself, and we are proud of the relationships we've built with clients, 
-                developers, and partners over the years.
+                Мы работаем с нетворком надежных разработчиков и партнеров, что гарантирует, что наши клиенты имеют доступ к лучшим домам и возможностям на рынке. Наша репутация говорит сама за себя, и мы гордитесь наотношениями, которым мы формировали с клиентами, разработчиками и партнерами в течение лет.
               </p>
             </section>
           </div>

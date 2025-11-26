@@ -27,36 +27,36 @@ const SlideInNotification = () => {
 
   return (
     <>
-      {/* WhatsApp Button (always visible if notification was shown, positioned above contact button) */}
+      {/* Кнопка WhatsApp (всегда видима, если уведомление было показано, расположена авыше кнопки контакта) */}
       {isNotificationShown && (
         <button
           onClick={handleShowNotification}
           className="fixed right-6 bottom-24 bg-green-600 text-white p-4 rounded-full shadow-lg hover:bg-green-700 transition z-40 flex items-center justify-center"
-          aria-label="Open WhatsApp message"
+          aria-label="Открыть сообщение WhatsApp"
           title="WhatsApp"
         >
           <FaWhatsapp size={24} />
         </button>
       )}
 
-      {/* Notification Message (positioned above WhatsApp button when visible) */}
+      {/* Сообщение (расположено авыше кнопки WhatsApp когда оно видимо) */}
       {isVisible && (
         <div className="fixed bottom-40 right-6 z-50 animate-fade-in">
           <div className="bg-white rounded-lg shadow-2xl p-6 max-w-sm border-l-4 border-amber-700">
             <button
               onClick={handleCloseNotification}
               className="absolute top-3 right-3 text-gray-400 hover:text-gray-600 transition"
-              aria-label="Close"
+              aria-label="Закрыть"
             >
               <X size={20} />
             </button>
 
             <div className="pr-6">
               <h3 className="text-lg font-bold text-gray-800 mb-2">
-                Get Free Consultation!
+                Получите бесплатную консультацию!
               </h3>
               <p className="text-gray-600 text-sm mb-4">
-                Contact us today to get a free consultation and estimate for your real estate needs.
+                Свяжитесь с нами сегодня и получите бесплатную консультацию для ваших нужд в недвижимости.
               </p>
 
               <a
@@ -66,7 +66,7 @@ const SlideInNotification = () => {
                 className="inline-flex items-center gap-2 bg-green-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-700 transition transform hover:scale-105"
               >
                 <FaWhatsapp size={20} />
-                Chat on WhatsApp
+                Пишите в WhatsApp
               </a>
             </div>
           </div>
